@@ -3,7 +3,7 @@ let encriptar = document.querySelector(".encriptar");
 let desencriptar = document.querySelector(".desencriptar");
 let copiar = document.querySelector(".copiar");
 let palabra = document.getElementById("palabra");
-let frase = document.querySelector("frase");
+let frase = document.querySelector(".frase");
 let encriptadoActual = "";
 
 const clickEncriptar = () => {
@@ -33,8 +33,8 @@ const clickEncriptar = () => {
   encriptadoActual = encriptada;
 
   if (encriptadoActual !== "") {
-    document.getElementById("vacio").setAttribute("class", "vacio, invisible");
-    document.getElementById("contenido").removeAttribute("invisible");
+    document.getElementById("vacio").setAttribute("class", "vacio invisible");
+    document.getElementById("contenido").classList.remove("invisible");
     document.getElementById("contenido").setAttribute("class", "contenido");
   }
 };
@@ -55,10 +55,16 @@ const clickDesencriptar = () => {
   let palabra = document.getElementById("palabra");
   palabra.innerHTML = desencriptada;
   encriptadoActual = desencriptada;
+
+  if (encriptadoActual !== "") {
+    document.getElementById("vacio").setAttribute("class", "vacio invisible");
+    document.getElementById("contenido").classList.remove("invisible");
+    document.getElementById("contenido").setAttribute("class", "contenido");
+  }
 };
 
 const clickCopiar = () => {
-  entrada.value = encriptadoActual;
+  navigator.clipboard.writeText(encriptadoActual);
 };
 
 encriptar.addEventListener("click", clickEncriptar);

@@ -93,9 +93,7 @@
     background-color: white;
     margin: 40px;
     width: 400px;
-    height: 944px;
     height: auto;
-    border-radius: 0.5rem;
     box-shadow: 0px 24px 32px -8px rgba(0, 0, 0, 0.08);
     border-radius: 2rem;
   }
@@ -113,7 +111,7 @@
     margin: 32px 32px 0 32px;
     font-size: 24px;
     line-height: 36px;
-    font-size: 400;
+    font-weight: 400;
     color: #495057;
     height: auto;
     width: auto;
@@ -243,18 +241,11 @@
   
     .encriptado {
       background-color: white;
-      margin: 40px;
-      width: 400px;
-      height: 944px;
-      border-radius: 0.5rem;
-      box-shadow: 0px 24px 32px -8px rgba(0, 0, 0, 0.08);
-      border-radius: 2rem;
-    }
-  
-    .encriptado {
+      margin: 0 auto;
       width: 90%;
       height: auto;
-      margin: 0 auto;
+      box-shadow: 0px 24px 32px -8px rgba(0, 0, 0, 0.08);
+      border-radius: 2rem;
     }
   
     .frases {
